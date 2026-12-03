@@ -1,0 +1,36 @@
+// Bootstrap 5.3.8 + Bootswatch Minty 5.3.8, customized for SSU-Time.
+// Selective CSS only: keep the native dialog, step navigation and timetable.
+@import "bootstrap/scss/functions";
+@import "bootswatch/dist/minty/variables";
+
+$primary: #087e98;
+$secondary: #4d6775;
+$body-color: #153e52;
+$body-bg: #f5fbfc;
+$headings-color: #153e52;
+$font-family-sans-serif: "Pretendard", "Segoe UI", "Malgun Gothic", sans-serif;
+$headings-font-family: $font-family-sans-serif;
+$min-contrast-ratio: 4.5;
+$border-radius: 0.75rem;
+$border-radius-lg: 1rem;
+$input-border-color: #c9dfe4;
+$input-focus-border-color: #087e98;
+$input-focus-box-shadow: 0 0 0 0.2rem rgba(#087e98, 0.18);
+$btn-focus-box-shadow: 0 0 0 0.2rem rgba(#087e98, 0.25);
+$web-font-path: false; // No Google Fonts/CDN requests while using school login.
+$enable-dark-mode: false;
+
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/variables-dark";
+@import "bootstrap/scss/maps";
+@import "bootstrap/scss/mixins";
+@import "bootstrap/scss/root";
+@import "bootstrap/scss/grid";
+@import "bootstrap/scss/forms";
+@import "bootstrap/scss/buttons";
+@import "bootstrap/scss/alert";
+@import "bootstrap/scss/badge";
+@import "bootswatch/dist/minty/bootswatch";
+
+// Bootstrap Reboot, typography, progress, card, modal and JS plugins are not
+// imported: their global rules would change the existing bespoke experience.

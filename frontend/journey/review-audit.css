@@ -1,0 +1,96 @@
+.audit-main {
+  max-width: 1120px;
+  margin: 2rem auto;
+  padding: 0 1.5rem 3rem;
+}
+.audit-main h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.audit-toolbar,
+.audit-card {
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #d3e8ee;
+  border-radius: 1.3rem;
+  margin-top: 1.5rem;
+}
+.audit-main label {
+  display: block;
+  margin: 0.8rem 0 0.4rem;
+  font-weight: 700;
+}
+.audit-main select,
+.audit-main textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #a6cbd7;
+  border-radius: 0.7rem;
+  color: #17475a;
+  background: #fff;
+  font: inherit;
+}
+.audit-main button {
+  margin-top: 1rem;
+}
+.audit-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.audit-table-wrap {
+  overflow-x: auto;
+  margin-top: 1.5rem;
+}
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+.audit-table caption {
+  color: #17475a;
+  font-weight: 700;
+  padding: 0.7rem;
+  text-align: left;
+}
+.audit-table th,
+.audit-table td {
+  padding: 0.85rem;
+  border-bottom: 1px solid #d3e8ee;
+  text-align: left;
+  white-space: nowrap;
+}
+.audit-main blockquote {
+  padding: 1rem;
+  margin: 1rem 0;
+  border-left: 4px solid #078198;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.audit-main [role="status"] {
+  min-height: 1.5em;
+}
+.audit-main li {
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.audit-main :focus-visible {
+  outline: 3px solid #078198;
+  outline-offset: 3px;
+}
+@media (max-width: 640px) {
+  .audit-table th,
+  .audit-table td {
+    white-space: normal;
+    padding: 0.65rem 0.35rem;
+    font-size: 0.875rem;
+  }
+  .audit-table th:first-child {
+    width: 35%;
+  }
+  .audit-columns {
+    grid-template-columns: 1fr;
+  }
+  .audit-main {
+    padding: 0 1rem 2rem;
+  }
+}

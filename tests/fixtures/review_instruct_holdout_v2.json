@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "origin": "new authored held-out cases frozen before their own first inference; separate regression outputs already inspected; assistant reference, not independently adjudicated",
+  "cases": [
+    {"id":"u01","text":"이번 강의는 숙제가 거의 없어서 부담이 가벼웠다. 다만 시험은 응용 문제가 대부분이라 꽤 어려웠다.","labels":{"assignment":"low","exam":"high"}},
+    {"id":"u02","text":"혼자 제출할 문제지가 매번 쌓여 과제량이 많았다. 시험은 평범한 난이도였다.","labels":{"assignment":"high","exam":"medium"}},
+    {"id":"u03","text":"조별 프로젝트는 딱 한 번 했다. 수업 설명은 비전공자인 나도 이해하기 쉬웠다.","labels":{"teamwork":"medium","difficulty":"low"}},
+    {"id":"u04","text":"수업마다 조끼리 토론하고 돌아가면서 정식 발표를 했다. 다들 적극적으로 의견을 나눠 분위기가 활발했다.","labels":{"teamwork":"high","atmosphere":"high"}},
+    {"id":"u05","text":"시험은 정말 쉬웠다. 하지만 내용을 설명하실 때 전제 지식을 생략해 수업 자체를 이해하기는 어려웠다.","labels":{"exam":"low","difficulty":"high"}},
+    {"id":"u06","text":"학점은 아낌없이 주시는 편이다. 출석은 부르지 않고 결석으로 인한 불이익도 없었다.","labels":{"grading":"high","attendance":"low"}},
+    {"id":"u07","text":"학점을 상당히 짜게 주셨고, 출결은 매번 엄격하게 확인하셨다.","labels":{"grading":"low","attendance":"high"}},
+    {"id":"u08","text":"발표도 조별 활동도 없었다. 강의실은 조용하고 모두 차분히 설명을 듣는 분위기였다.","labels":{"teamwork":"low","atmosphere":"low"}},
+    {"id":"u09","text":"교수님이 상냥하고 학생들을 배려하신다. 나는 시험에서 95점을 받아서 기분이 좋았다.","labels":{}},
+    {"id":"u10","text":"지인은 작년에 시험이 어렵다고 했다. 나는 아직 첫 시험도 안 봐서 난이도를 모른다.","labels":{}},
+    {"id":"u11","text":"중간시험은 쉬웠지만 기말시험은 어려웠다. 두 시험의 난이도가 완전히 달랐다.","labels":{}},
+    {"id":"u12","text":"발표 자료는 홈페이지에 있고 보고서 작성 요령도 안내돼 있다. 실제로 뭘 제출하는지는 아직 공지가 없다.","labels":{}}
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "ssu-synthetic-review-demo-v1",
+  "notice": "팀 촬영용으로 직접 작성한 가상 과목·교수·강의평입니다.",
+  "term": {
+    "year": 2026,
+    "semester": "2"
+  },
+  "courses": [
+    {
+      "id": "recording-algorithms",
+      "code": "REC1",
+      "name": "가상 알고리즘",
+      "category": "전공필수",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-algorithms-01",
+          "professor": "가상 알고리즘 A 교수",
+          "day": 0,
+          "start": 630,
+          "end": 705
+        },
+        {
+          "id": "recording-algorithms-02",
+          "professor": "가상 알고리즘 B 교수",
+          "day": 0,
+          "start": 660,
+          "end": 735
+        }
+      ]
+    },
+    {
+      "id": "recording-ml",
+      "code": "REC2",
+      "name": "가상 머신러닝",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-ml-01",
+          "professor": "가상 머신러닝 교수",
+          "day": 0,
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "id": "recording-web",
+      "code": "REC3",
+      "name": "가상 웹프로그래밍",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-web-01",
+          "professor": "가상 웹프로그래밍 교수",
+          "day": 1,
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "id": "recording-networks",
+      "code": "REC4",
+      "name": "가상 데이터통신",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-networks-01",
+          "professor": "가상 데이터통신 교수",
+          "day": 2,
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "id": "recording-os",
+      "code": "REC5",
+      "name": "가상 운영체제",
+      "category": "전공필수",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-os-01",
+          "professor": "가상 운영체제 A 교수",
+          "day": 3,
+          "start": 810,
+          "end": 885
+        },
+        {
+          "id": "recording-os-02",
+          "professor": "가상 운영체제 B 교수",
+          "day": 3,
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "id": "recording-cities",
+      "code": "REC6",
+      "name": "가상 글로벌도시이해",
+      "category": "교양필수",
+      "credits": 2,
+      "sections": [
+        {
+          "id": "recording-cities-01",
+          "professor": "가상 도시문화 교수",
+          "day": 2,
+          "start": 810,
+          "end": 885
+        }
+      ]
+    },
+    {
+      "id": "recording-art",
+      "code": "REC7",
+      "name": "가상 유럽예술의이해",
+      "category": "교양선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-art-01",
+          "professor": "가상 예술 교수",
+          "day": 4,
+          "start": 630,
+          "end": 705
+        }
+      ]
+    },
+    {
+      "id": "recording-culture",
+      "code": "REC8",
+      "name": "가상 아시아문화교류",
+      "category": "교양선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "recording-culture-01",
+          "professor": "가상 문화교류 교수",
+          "day": 3,
+          "start": 630,
+          "end": 705
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rec-algorithms-01-1",
+      "sectionId": "recording-algorithms-01",
+      "text": "시험은 쉬웠어요. 실습에서 풀었던 예제가 나왔어요."
+    },
+    {
+      "id": "rec-algorithms-01-2",
+      "sectionId": "recording-algorithms-01",
+      "text": "시험 부담이 적었어요. 시험 전에 연습 문제를 정리해 줬어요."
+    },
+    {
+      "id": "rec-algorithms-02-1",
+      "sectionId": "recording-algorithms-02",
+      "text": "시험 난이도는 보통이었어요. 정렬 문제는 풀이 과정을 직접 써요."
+    },
+    {
+      "id": "rec-algorithms-02-2",
+      "sectionId": "recording-algorithms-02",
+      "text": "시험 부담은 보통이었어요. 계산과 설명 문제가 섞여 나와요."
+    },
+    {
+      "id": "rec-ml-01-1",
+      "sectionId": "recording-ml-01",
+      "text": "시험 부담이 적었어요. 연습용 표를 읽는 문제가 나왔어요."
+    },
+    {
+      "id": "rec-ml-01-2",
+      "sectionId": "recording-ml-01",
+      "text": "시험은 쉬운 편이었어요. 기본 개념을 묻는 문제가 중심이에요."
+    },
+    {
+      "id": "rec-web-01-1",
+      "sectionId": "recording-web-01",
+      "text": "시험 난이도는 보통이었어요. 화면을 구성하는 코드의 동작을 설명했어요."
+    },
+    {
+      "id": "rec-web-01-2",
+      "sectionId": "recording-web-01",
+      "text": "시험 부담은 보통이었어요. 매주 만든 실습을 정리하면 도움이 돼요."
+    },
+    {
+      "id": "rec-networks-01-1",
+      "sectionId": "recording-networks-01",
+      "text": "시험은 어려웠어요. 패킷이 전달되는 과정을 순서대로 설명해야 했어요."
+    },
+    {
+      "id": "rec-networks-01-2",
+      "sectionId": "recording-networks-01",
+      "text": "시험 부담이 컸어요. 여러 개념을 한 문제에 묶어서 내요."
+    },
+    {
+      "id": "rec-os-01-1",
+      "sectionId": "recording-os-01",
+      "text": "시험은 쉬운 편이었어요. 실습에서 읽었던 표를 해석하는 문제가 나왔어요."
+    },
+    {
+      "id": "rec-os-01-2",
+      "sectionId": "recording-os-01",
+      "text": "시험 부담이 적었어요. 핵심 용어를 중심으로 물어봤어요."
+    },
+    {
+      "id": "rec-os-02-1",
+      "sectionId": "recording-os-02",
+      "text": "시험은 보통 수준이었어요. 프로세스 상태를 그림으로 표시했어요."
+    },
+    {
+      "id": "rec-os-02-2",
+      "sectionId": "recording-os-02",
+      "text": "시험 부담은 보통이었어요. 수업 예제에 나온 순서를 설명했어요."
+    },
+    {
+      "id": "rec-cities-01-1",
+      "sectionId": "recording-cities-01",
+      "text": "시험 부담은 보통이었어요. 다룬 도시들을 비교하는 문제가 나왔어요."
+    },
+    {
+      "id": "rec-cities-01-2",
+      "sectionId": "recording-cities-01",
+      "text": "시험 난이도는 보통이었어요. 사진을 보고 배운 특징을 서술했어요."
+    },
+    {
+      "id": "rec-art-01-1",
+      "sectionId": "recording-art-01",
+      "text": "시험은 쉬웠어요. 작품을 보고 배운 특징을 고르는 문제가 나왔어요."
+    },
+    {
+      "id": "rec-art-01-2",
+      "sectionId": "recording-art-01",
+      "text": "시험 부담이 적었어요. 수업에서 본 작품과 예시를 정리하면 됐어요."
+    },
+    {
+      "id": "rec-culture-01-1",
+      "sectionId": "recording-culture-01",
+      "text": "시험은 보통이었어요. 문화 교류 사례 두 가지를 비교하는 문제가 나왔어요."
+    },
+    {
+      "id": "rec-culture-01-2",
+      "sectionId": "recording-culture-01",
+      "text": "시험 부담은 보통이었어요. 발표에 쓴 사례를 설명하면 도움이 됐어요."
+    }
+  ]
+}

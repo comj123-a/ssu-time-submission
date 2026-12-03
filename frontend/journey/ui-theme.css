@@ -1,0 +1,104 @@
+/* SSU-Time branding over the real Bootstrap/Bootswatch component build. */
+body {
+  font-family: var(--bs-body-font-family);
+}
+.btn {
+  --bs-btn-font-weight: 700;
+  --bs-btn-focus-box-shadow: 0 0 0 0.2rem rgba(8, 126, 152, 0.25);
+  letter-spacing: -0.15px;
+}
+.primary.btn:hover {
+  filter: brightness(0.96);
+}
+.secondary.btn {
+  --bs-btn-color: #153e52;
+  --bs-btn-border-color: #c9dfe4;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #087e98;
+  --bs-btn-hover-border-color: #087e98;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #087996;
+}
+.login-panel .form-control {
+  min-height: 54px;
+  border-radius: 14px;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: #087e98 !important;
+  box-shadow: 0 0 0 0.2rem rgba(8, 126, 152, 0.18);
+}
+.form-check-input {
+  margin: 0;
+  flex-shrink: 0;
+  border-color: #89a9b7;
+}
+.personal-schedule select.form-select {
+  padding-right: 2rem;
+  background-image: var(--bs-form-select-bg-img);
+  background-repeat: no-repeat;
+  background-position: right 0.6rem center;
+  background-size: 16px 12px;
+}
+.form-check-input:checked {
+  background-color: #087e98;
+  border-color: #087e98;
+}
+.choice .btn {
+  --bs-btn-border-width: 1px;
+  --bs-btn-border-color: #d9eaf0;
+  --bs-btn-color: #3a6174;
+  --bs-btn-hover-bg: #e6f5f8;
+  --bs-btn-hover-color: #153e52;
+  --bs-btn-active-bg: #087e98;
+  --bs-btn-active-color: #fff;
+  white-space: normal;
+}
+.flow-paper .choice span.btn {
+  border: var(--bs-btn-border-width) solid var(--bs-btn-border-color);
+  background: #f4fafc;
+  color: #3a6174;
+}
+.flow-paper .choice:has(input:checked) span.btn {
+  background: #087e98;
+  border-color: #087e98;
+  color: #fff;
+}
+.plan-highlights .badge {
+  white-space: normal;
+  line-height: 1.5;
+  font-size: inherit;
+  font-weight: 600;
+}
+body[data-page="results"] .result-summary.row {
+  margin-left: 0;
+  margin-right: 0;
+  gap: 0;
+}
+body[data-page="results"] .result-summary.row > div {
+  min-width: 0;
+}
+body[data-page="results"] .result-summary.row > div:last-child {
+  max-width: none;
+}
+.badge.mode-chip {
+  font-weight: 500;
+  line-height: 1.25;
+}
+#page-error.alert {
+  --bs-alert-color: #9b3f31;
+  --bs-alert-bg: #fff7f3;
+  --bs-alert-border-color: #efc8bf;
+  border-radius: 18px;
+  line-height: 1.6;
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .form-control,
+  .form-select {
+    transition: none;
+  }
+}

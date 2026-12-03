@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>개인 데이터 백업·복원 · SSU-TIME</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/journey.css?v=improve-20261117" />
+    <link rel="stylesheet" href="/data-tools.css?v=improve-20261117" />
+    <script type="module" src="/backup.js?v=improve-20261117"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 이동</a>
+    <header class="site-head">
+      <a class="wordmark" href="/courses.html"
+        ><span class="logo-dot" aria-hidden="true">S</span>SSU<span
+          >-TIME</span
+        ></a
+      >
+      <nav class="tool-nav" aria-label="데이터 도구">
+        <a href="/evaluation.html">품질 평가</a
+        ><a href="/courses.html">과목 선택</a>
+      </nav>
+    </header>
+    <main id="main" class="audit-main" tabindex="-1">
+      <h1>개인 데이터 백업·복원</h1>
+      <p id="tool-status" role="status" aria-live="polite">
+        세션을 확인하고 있어요.
+      </p>
+      <p id="tool-error" class="error" role="alert" hidden></p>
+      <section class="audit-card" aria-labelledby="export-title">
+        <h2 id="export-title">백업 파일 저장</h2>
+        <p>
+          현재 계정의 강의평 원문·벡터·분석, 검수·평가 이력, 저장한 시간표·조건
+          및 저장된 학사 자료를 JSON 파일로 내보냅니다.
+        </p>
+        <p class="small-note">
+          개인 자료가 들어 있으니 본인이 보관해 주세요. 학교 비밀번호·로그인
+          세션·모델 파일은 포함하지 않습니다.
+        </p>
+        <button class="primary" id="export">백업 JSON 저장</button>
+      </section>
+      <section class="audit-card" aria-labelledby="import-title">
+        <h2 id="import-title">백업 파일 복원</h2>
+        <p>
+          기존 기록과 조건을 유지하면서 없는 기록을 추가합니다. 먼저 복원할
+          내용을 확인해 주세요.
+        </p>
+        <label for="backup-file">SSU-TIME 백업 JSON · 최대 20MB</label
+        ><input id="backup-file" type="file" accept=".json,application/json" />
+        <div class="tool-actions">
+          <button class="secondary" id="check-file" disabled>
+            복원 내용 미리보기
+          </button>
+        </div>
+        <div id="preview" hidden>
+          <h3>복원할 내용</h3>
+          <p id="context-note"></p>
+          <div id="preview-table" class="audit-table-wrap" tabindex="0"></div>
+          <p class="small-note">
+            학교 계정은 학교 계정 백업만, 예제 계정은 예제 백업만 복원합니다.
+            학사 조건이 다르면 학교 연결은 건너뛰고 재확인이 필요합니다.
+            미리보기는 15분 동안 유효합니다.
+          </p>
+          <button class="primary" id="restore" disabled>
+            확인한 자료 복원
+          </button>
+        </div>
+      </section>
+    </main>
+    <noscript>JavaScript를 켜야 이용할 수 있어요.</noscript>
+  </body>
+</html>

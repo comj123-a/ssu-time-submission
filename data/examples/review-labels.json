@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "ssu-review-labels-v1",
+  "datasetKind": "synthetic",
+  "split": "dev",
+  "rightsConfirmed": true,
+  "annotators": 1,
+  "adjudicated": false,
+  "cases": [
+    {
+      "id": "fake-1",
+      "group": "fake-course-professor-term",
+      "text": "과제가 적어요. 시험은 보통입니다.",
+      "labels": {"assignment": "low", "teamwork": "missing", "exam": "medium", "difficulty": "missing", "grading": "missing", "attendance": "missing", "atmosphere": "missing"}
+    },
+    {
+      "id": "fake-2",
+      "group": "fake-course-professor-term",
+      "text": "과제는 잘 모르겠어요. 팀플은 없어요.",
+      "labels": {"assignment": "unclear", "teamwork": "low", "exam": "missing", "difficulty": "missing", "grading": "missing", "attendance": "missing", "atmosphere": "missing"}
+    },
+    {
+      "id": "fake-3",
+      "group": "fake-course-professor-term",
+      "text": "과제는 적어요. 하지만 과제가 많아요.",
+      "labels": {"assignment": "mixed", "teamwork": "missing", "exam": "missing", "difficulty": "missing", "grading": "missing", "attendance": "missing", "atmosphere": "missing"}
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Full local CPU workflow; public model files are downloaded separately.
+-r requirements.txt
+-r requirements-usaint.txt
+-r requirements-ml.txt
+-r requirements-vector.txt

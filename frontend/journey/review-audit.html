@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>강의평 분석 검수 · SSU-Time</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/journey.css?v=improve-20261117" />
+    <link rel="stylesheet" href="/review-audit.css?v=audit-20261106" />
+    <script
+      type="module"
+      src="/review-audit.js?v=audit-labels-20261201"
+    ></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 이동</a>
+    <header class="site-head">
+      <a class="wordmark" href="/courses.html"
+        ><span class="logo-dot" aria-hidden="true">S</span>SSU<span
+          >-TIME</span
+        ></a
+      >
+      <nav class="tool-nav">
+        <a class="quiet" href="/evaluation.html">품질 평가</a>
+        <a class="quiet" href="/backup.html">백업·복원</a>
+        <a class="quiet" href="/results.html">시간표로 돌아가기</a>
+      </nav>
+    </header>
+    <main id="main" class="audit-main" tabindex="-1">
+      <h1>강의평 분석 검수</h1>
+      <p>
+        기존 강의평과 자동 분석을 확인하고, 추천에 적용할 값을 수정할 수 있어요.
+      </p>
+      <p id="audit-status" role="status" aria-live="polite">
+        연결된 분석을 불러오고 있어요.
+      </p>
+      <p id="audit-error" class="error" role="alert" hidden></p>
+      <div id="audit-content" hidden>
+        <p id="audit-notice" class="small-note"></p>
+        <div class="audit-toolbar">
+          <label for="audit-section">검수할 수업</label>
+          <select id="audit-section"></select>
+          <button type="button" class="secondary" id="audit-reload">
+            최신 값 불러오기
+          </button>
+        </div>
+        <div class="audit-table-wrap">
+          <table class="audit-table">
+            <caption>
+              자동 분석과 현재 적용값 비교
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">항목</th>
+                <th scope="col">자동 분석</th>
+                <th scope="col">현재 적용</th>
+                <th scope="col">검수</th>
+              </tr>
+            </thead>
+            <tbody id="audit-values"></tbody>
+          </table>
+        </div>
+        <section class="audit-card" aria-labelledby="audit-edit-title">
+          <h2 id="audit-edit-title">적용값 수정</h2>
+          <form id="audit-form">
+            <div class="audit-columns">
+              <div>
+                <label for="audit-feature">항목</label
+                ><select id="audit-feature"></select>
+              </div>
+              <div>
+                <label for="audit-level">적용 방식</label
+                ><select id="audit-level">
+                  <option value="automatic">자동 분석값 사용</option>
+                  <option value="low">낮음</option>
+                  <option value="medium">보통</option>
+                  <option value="high">높음</option>
+                  <option value="unknown">판단 보류 · 성향 미확정</option>
+                </select>
+              </div>
+            </div>
+            <p id="audit-scale" class="small-note"></p>
+            <label for="audit-source">이 수업의 기존 강의평</label
+            ><select id="audit-source"></select>
+            <blockquote id="audit-source-text"></blockquote>
+            <label for="audit-quote">판단에 사용한 원문 구절</label>
+            <textarea id="audit-quote" maxlength="2000" rows="4"></textarea>
+            <label for="audit-reason">수정 이유</label>
+            <textarea
+              id="audit-reason"
+              maxlength="300"
+              rows="2"
+              placeholder="어떤 근거로 이 값을 적용하는지 적어 주세요."
+            ></textarea>
+            <p class="small-note">
+              낮음·보통·높음은 실제 원문 근거가 필요해요. 판단 보류는 성향을
+              확정하지 않고 중립 처리하며, 복원은 원래 자동값으로 되돌립니다.
+            </p>
+            <button class="primary" id="audit-save">검수값 적용</button>
+          </form>
+        </section>
+        <section class="audit-card" aria-labelledby="audit-history-title">
+          <h2 id="audit-history-title">최근 수정 이력</h2>
+          <ol id="audit-history"></ol>
+        </section>
+      </div>
+    </main>
+    <noscript><p>JavaScript를 켜야 검수 화면을 사용할 수 있어요.</p></noscript>
+  </body>
+</html>

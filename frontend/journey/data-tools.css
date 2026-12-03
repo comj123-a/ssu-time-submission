@@ -1,0 +1,139 @@
+@import url("/review-audit.css?v=audit-20261106");
+.tool-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.tool-controls {
+  display: flex;
+  gap: 12px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.tool-controls > div {
+  flex: 1;
+  min-width: 180px;
+}
+.audit-card {
+  margin-block: 24px;
+}
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+.tool-grid label {
+  display: block;
+  font-weight: 600;
+}
+.tool-grid select {
+  width: 100%;
+  margin-top: 6px;
+}
+.tool-source {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 240px;
+  overflow: auto;
+  padding: 16px;
+  background: #f0f8fa;
+  border-radius: 12px;
+}
+.audit-table {
+  min-width: 600px;
+}
+.tool-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.tool-actions .primary {
+  width: auto;
+}
+.tool-muted {
+  color: #3f6170;
+}
+.audit-main .small-note {
+  overflow-wrap: anywhere;
+}
+.tool-progress {
+  width: 100%;
+  height: 20px;
+}
+h2 {
+  font-size: 1.35rem;
+}
+input[type="file"] {
+  max-width: 100%;
+}
+#report-view[hidden],
+#preview[hidden] {
+  display: none;
+}
+.tool-job {
+  padding: 16px;
+  border: 1px solid #accbd4;
+  border-radius: 16px;
+}
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding: 10px 0;
+}
+.audit-main {
+  max-width: 1200px;
+}
+select,
+button,
+input {
+  max-width: 100%;
+}
+@media (max-width: 500px) {
+  .site-head {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .audit-main {
+    padding: 20px 12px;
+  }
+  .audit-card {
+    padding: 16px;
+  }
+  .tool-nav {
+    font-size: 0.9rem;
+  }
+  .tool-controls > div {
+    min-width: 100%;
+  }
+}
+
+.feedback-reasons {
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid #aacbd5;
+  border-radius: 12px;
+}
+.feedback-reasons legend {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.feedback-reasons .check-row {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#catalog-report td {
+  white-space: normal;
+  min-width: 120px;
+  overflow-wrap: anywhere;
+}
+#catalog-report th {
+  white-space: normal;
+}
+#feedback-history td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 100px;
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "ssu-catalog-v1",
+  "term": { "year": 2026, "semester": "2" },
+  "provenance": {
+    "kind": "synthetic",
+    "capturedAt": "2026-10-12T05:45:00+09:00",
+    "label": "직접 만든 입력 규격 검사용 가상 강의, 실제 개설 강의 아님",
+    "rightsConfirmed": false
+  },
+  "courses": [
+    {
+      "id": "fake-course-001",
+      "code": "FAKE001",
+      "name": "가상 데이터 설계",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "fake-course-001-A",
+          "division": "A",
+          "professors": ["가상 A 교수"],
+          "delivery": "scheduled",
+          "meetings": [{ "day": 0, "start": 540, "end": 630 }],
+          "eligibility": {
+            "status": "eligible",
+            "reason": "가상 입력에서 가능으로 설정",
+            "source": "시연용 설정"
+          }
+        },
+        {
+          "id": "fake-course-001-B",
+          "division": "B",
+          "professors": ["가상 A 교수"],
+          "delivery": "scheduled",
+          "meetings": [{ "day": 1, "start": 630, "end": 720 }],
+          "eligibility": {
+            "status": "unknown",
+            "reason": "수강 제한 자료 미확인",
+            "source": "가상 입력"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fake-course-002",
+      "code": "FAKE002",
+      "name": "가상 데이터 설계",
+      "category": "교양선택",
+      "credits": 2,
+      "sections": [
+        {
+          "id": "fake-course-002-A",
+          "division": "A",
+          "professors": ["가상 A 교수"],
+          "delivery": "scheduled",
+          "meetings": [{ "day": 5, "start": 1080, "end": 1200 }],
+          "eligibility": {
+            "status": "eligible",
+            "reason": "가상 입력에서 가능으로 설정",
+            "source": "시연용 설정"
+          }
+        }
+      ]
+    }
+  ]
+}

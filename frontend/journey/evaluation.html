@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>추천 분석 품질 평가 · SSU-TIME</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/journey.css?v=improve-20261117" />
+    <link rel="stylesheet" href="/data-tools.css?v=improve-20261117" />
+    <script type="module" src="/evaluation.js?v=elective-reasons-20261201"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 이동</a>
+    <header class="site-head">
+      <a class="wordmark" href="/courses.html"
+        ><span class="logo-dot" aria-hidden="true">S</span>SSU<span
+          >-TIME</span
+        ></a
+      >
+      <nav class="tool-nav" aria-label="데이터 도구">
+        <a href="/review-audit.html">분석 검수</a
+        ><a href="/backup.html">백업·복원</a><a href="/results.html">시간표</a>
+      </nav>
+    </header>
+    <main id="main" class="audit-main" tabindex="-1">
+      <h1>추천 분석 품질 평가</h1>
+      <p>
+        동일한 원문에 대한 규칙 분석과 로컬 임베딩·NLI 분석을 비교해요. 평가는
+        추천 적용값을 바꾸지 않습니다.
+      </p>
+      <p id="tool-status" role="status" aria-live="polite">
+        자료를 불러오고 있어요.
+      </p>
+      <p id="tool-error" class="error" role="alert" hidden></p>
+      <section class="audit-card" aria-labelledby="reference-title">
+        <h2 id="reference-title">1. 원문과 검수 기준</h2>
+        <div class="tool-controls">
+          <div>
+            <label for="source">평가 자료</label
+            ><select id="source"></select>
+          </div>
+          <button class="secondary" id="reload">자료 불러오기</button>
+        </div>
+        <p id="dataset-notice" class="small-note"></p>
+        <label for="case">강의평</label
+        ><select id="case"></select>
+        <blockquote
+          id="case-text"
+          class="tool-source"
+          tabindex="0"
+        ></blockquote>
+        <p id="reference-origin" class="small-note"></p>
+        <form id="reference-form">
+          <div id="reference-fields" class="tool-grid"></div>
+          <p class="small-note">
+            미검수는 채점에서 제외합니다. 근거 없음은 해당 항목이 언급되지 않은
+            경우, 판단 보류는 의미를 확정하기 어려운 경우, 상반된 평가는 서로
+            다른 수준이 함께 나온 경우입니다. 낮음·높음은 항목의 양이나 정도이며
+            좋고 나쁨을 뜻하지 않아요.
+          </p>
+          <button class="secondary" id="save-reference">검수 기준 저장</button>
+        </form>
+      </section>
+      <section class="audit-card" aria-labelledby="run-title">
+        <h2 id="run-title">2. 두 분석 방식 비교</h2>
+        <p>
+          원문은 현재 PC의 로컬 모델로 처리합니다. 완료한 항목은 재시도 시
+          재사용해요.
+        </p>
+        <div class="tool-actions">
+          <button class="primary" id="run">비교 실행</button
+          ><button class="secondary" id="refresh-job">작업 상태 확인</button>
+        </div>
+        <div id="job" class="tool-job" hidden>
+          <p id="job-status" role="status" aria-live="polite"></p>
+          <progress
+            id="job-progress"
+            class="tool-progress"
+            aria-label="평가 진행률"
+          ></progress>
+          <div class="tool-actions">
+            <button class="secondary" id="cancel" hidden>취소</button
+            ><button class="secondary" id="retry" hidden>
+              체크포인트 재시도
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="audit-card" aria-labelledby="history-title">
+        <h2 id="history-title">3. 평가 결과</h2>
+        <div class="tool-controls">
+          <div>
+            <label for="history">저장된 평가</label
+            ><select id="history"></select>
+          </div>
+          <button class="secondary" id="open-report">결과 보기</button>
+        </div>
+        <div id="report-view" hidden>
+          <p id="report-notice" class="small-note"></p>
+          <p id="report-model" class="small-note"></p>
+          <div id="summary" class="audit-table-wrap" tabindex="0"></div>
+          <div id="per-feature" class="audit-table-wrap" tabindex="0"></div>
+          <div class="tool-controls">
+            <div>
+              <label for="matrix-method">혼동행렬 분석 방식</label
+              ><select id="matrix-method">
+                <option value="rules">규칙 분석</option>
+                <option value="sbert-hybrid">임베딩·NLI</option>
+              </select>
+            </div>
+            <div>
+              <label for="matrix-feature">혼동행렬 항목</label
+              ><select id="matrix-feature"></select>
+            </div>
+          </div>
+          <div id="matrix" class="audit-table-wrap" tabindex="0"></div>
+          <p class="small-note">
+            일치율·수준 정밀도는 검수된 항목만 사용하며, 전체 수준 출력률은
+            미검수 항목도 포함합니다. 보류·근거 없음도 별도 분류로 비교합니다.
+            검수자 독립성이나 실제 추천 만족도를 검증한 결과는 아닙니다.
+          </p>
+          <div id="differences" class="audit-table-wrap" tabindex="0"></div>
+          <label for="report-case">평가 당시 원문</label
+          ><select id="report-case"></select>
+          <blockquote
+            id="report-case-text"
+            class="tool-source"
+            tabindex="0"
+          ></blockquote>
+          <div id="case-result" class="audit-table-wrap" tabindex="0"></div>
+          <div class="tool-actions">
+            <button class="secondary" id="download-report">
+              원문 없는 결과 JSON 저장</button
+            ><button class="secondary" id="delete-report">
+              이 평가 이력 삭제
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <noscript>JavaScript를 켜야 이용할 수 있어요.</noscript>
+  </body>
+</html>

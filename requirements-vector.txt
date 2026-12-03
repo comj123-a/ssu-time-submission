@@ -1,0 +1,2 @@
+# Optional local vector search. No extra server or paid API.
+sqlite-vec==0.1.6

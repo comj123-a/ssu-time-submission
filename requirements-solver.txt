@@ -1,0 +1,2 @@
+# Local CPU constraint solver; no server, key or paid API.
+ortools==9.15.6755

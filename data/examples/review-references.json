@@ -1,0 +1,8 @@
+[
+  {"id":"example-exact","courseCode":"FAKE002","professors":["가상 A 교수"],"term":{"year":2026,"semester":"2"}},
+  {"id":"example-ambiguous","courseCode":"FAKE001","professors":["가상 A 교수"],"term":{"year":2026,"semester":"2"}},
+  {"id":"example-historical","courseCode":"FAKE001","professors":["가상 A 교수"],"term":{"year":2025,"semester":"2"}},
+  {"id":"example-no-term","courseCode":"FAKE001","professors":["가상 A 교수"]},
+  {"id":"example-conflict","courseCode":"FAKE001","courseName":"가상 다른 과목","professors":["가상 A 교수"],"term":{"year":2026,"semester":"2"}},
+  {"id":"example-unmatched","courseCode":"FAKE001","professors":["가상 B 교수"],"term":{"year":2026,"semester":"2"}}
+]

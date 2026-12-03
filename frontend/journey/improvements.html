@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>추천 피드백·운영 점검 · SSU-TIME</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/journey.css?v=improve-20261117" />
+    <link rel="stylesheet" href="/data-tools.css?v=improve-20261117" />
+    <script type="module" src="/improvements.js?v=improve-20261117"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">본문으로 이동</a>
+    <header class="site-head">
+      <a class="wordmark" href="/courses.html"
+        ><span class="logo-dot" aria-hidden="true">S</span>SSU<span
+          >-TIME</span
+        ></a
+      >
+      <nav class="tool-nav" aria-label="추천 도구">
+        <a href="/evaluation.html">분석 품질 평가</a
+        ><a href="/backup.html">백업·복원</a><a href="/results.html">시간표</a>
+      </nav>
+    </header>
+    <main id="main" class="audit-main" tabindex="-1">
+      <h1>추천 피드백·운영 점검</h1>
+      <p>
+        추천한 시간표에 대한 의견과 실행 성능, 학교 강의 정보의 변경을 확인해요.
+      </p>
+      <p id="tool-status" role="status" aria-live="polite">
+        현재 계정의 기록을 불러오고 있어요.
+      </p>
+      <p id="tool-error" class="error" role="alert" hidden></p>
+      <button id="reload-all" class="secondary">최신 기록 불러오기</button>
+      <section
+        class="audit-card"
+        id="feedback"
+        aria-labelledby="feedback-title"
+      >
+        <h2 id="feedback-title">1. 추천 결과 피드백</h2>
+        <p>
+          시간표 결과에서 ‘이 시간표 피드백’을 누르면 평점과 선택 이유를 남길 수
+          있어요. 기록은 현재 계정에 저장하며 추천 점수나 모델을 자동 변경하지
+          않습니다.
+        </p>
+        <p id="feedback-summary" class="small-note"></p>
+        <div id="feedback-edit" hidden>
+          <h3 id="feedback-plan-title">선택한 시간표</h3>
+          <p id="feedback-plan-description" class="small-note"></p>
+          <form id="feedback-form">
+            <div class="tool-grid">
+              <div>
+                <label for="feedback-rating">만족도</label
+                ><select id="feedback-rating" required>
+                  <option value="5">5 · 매우 만족</option>
+                  <option value="4">4 · 만족</option>
+                  <option value="3">3 · 보통</option>
+                  <option value="2">2 · 아쉬움</option>
+                  <option value="1">1 · 매우 아쉬움</option>
+                </select>
+              </div>
+              <div>
+                <label for="feedback-decision">선택 여부</label
+                ><select id="feedback-decision">
+                  <option value="chosen">이 시간표 선택</option>
+                  <option value="considering">고민 중</option>
+                  <option value="rejected">선택하지 않음</option>
+                </select>
+              </div>
+            </div>
+            <fieldset class="feedback-reasons">
+              <legend>판단에 영향을 준 항목 · 복수 선택</legend>
+              <div id="feedback-reasons" class="tool-actions"></div>
+            </fieldset>
+            <label for="feedback-comment">의견 · 선택 사항, 최대 300자</label
+            ><textarea
+              id="feedback-comment"
+              maxlength="300"
+              rows="3"
+            ></textarea>
+            <div class="tool-actions">
+              <button id="save-feedback" class="primary">피드백 저장</button
+              ><button id="reload-feedback" type="button" class="secondary">
+                최신 값 다시 불러오기
+              </button>
+            </div>
+            <p id="feedback-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div id="feedback-history" class="audit-table-wrap" tabindex="0"></div>
+      </section>
+      <section
+        class="audit-card"
+        id="performance"
+        aria-labelledby="performance-title"
+      >
+        <h2 id="performance-title">2. 추천 성능 점검</h2>
+        <p>
+          최근 추천 요청의 서버 측 실행 기록입니다. 브라우저 전송·화면 그리기
+          시간은 포함하지 않습니다.
+        </p>
+        <div id="timings" class="audit-table-wrap" tabindex="0"></div>
+        <h3>가상 자료로 부하 검사</h3>
+        <p class="small-note">
+          과목·분반 증가, 자동 교양 40과목, 불가능한 조건, 캐시 반복 조회와 동시
+          계산 4건을 검사해요. 실제 학교 조회나 강의평 모델은 실행하지 않습니다.
+        </p>
+        <div class="tool-actions">
+          <button id="run-benchmark" class="primary">성능 검사 실행</button
+          ><button id="refresh-benchmark" class="secondary">
+            작업 상태 확인</button
+          ><button id="cancel-benchmark" class="secondary" hidden>
+            측정 취소
+          </button>
+        </div>
+        <p id="benchmark-status" role="status" aria-live="polite"></p>
+        <progress
+          id="benchmark-progress"
+          class="tool-progress"
+          aria-label="성능 검사 진행률"
+          hidden
+        ></progress
+        ><label for="benchmark-history">보관한 성능 검사 · 최근 10개</label
+        ><select id="benchmark-history"></select>
+        <div id="benchmark-report"></div>
+      </section>
+      <section class="audit-card" id="catalog" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">3. 학교 자료 변경 비교</h2>
+        <p id="catalog-status" class="small-note"></p>
+        <p>
+          교수·분반·수업 시간·학점의 변경과 저장한 시간표의 영향을 비교합니다.
+          시간표나 선택 조건을 자동으로 바꾸지 않습니다.
+        </p>
+        <button id="refresh-catalog" class="secondary" disabled>
+          저장된 학교 조회 범위 갱신
+        </button>
+        <p class="small-note">
+          갱신은 저장된 전공·교양 범위를 학교에서 다시 조회합니다. 검색으로만
+          불러왔던 추가 범위는 제외되므로 필요하면 과목 선택에서 다시 검색해
+          주세요. 조회 실패 시 기존 목록을 유지합니다.
+        </p>
+        <label for="catalog-history">변경 기록 · 최근 10개</label
+        ><select id="catalog-history"></select
+        ><button id="open-change" class="secondary">변경 상세 확인</button>
+        <div id="catalog-report"></div>
+      </section>
+    </main>
+    <noscript>JavaScript를 켜야 이용할 수 있어요.</noscript>
+  </body>
+</html>

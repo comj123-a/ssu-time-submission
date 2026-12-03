@@ -1,0 +1,27 @@
+{
+  "name": "ssu-time-web",
+  "private": true,
+  "version": "0.4.0",
+  "type": "module",
+  "description": "SSU-Time local team project: current desktop web flow",
+  "scripts": {
+    "build:ui": "node scripts/build_ui_theme.mjs",
+    "test:unit": "node tests/calendar-utils.mjs && node tests/personal-constraints.mjs && node tests/review-evidence.mjs && node tests/score-explanation.mjs && node tests/result-insights.mjs && node tests/journey-actions.mjs && node tests/ui-components.mjs && node tests/subject-selection.mjs && node tests/name-search.mjs && node tests/credit-limit.mjs",
+    "test:audit": "node tests/review-audit-browser.mjs",
+    "test:jobs": "node tests/jobs-undo-browser.mjs",
+    "test:journey": "node tests/journey-browser.mjs",
+    "test:school": "node tests/simple-school-browser.mjs",
+    "test:reviews": "node tests/synthetic-reviews-browser.mjs",
+    "format:check": "prettier --check frontend tests/*.mjs package.json",
+    "test:tools": "node tests/data-tools-browser.mjs",
+    "test:improvements": "node tests/improvements-browser.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "bootstrap": "5.3.8",
+    "bootswatch": "5.3.8",
+    "playwright": "1.62.1",
+    "prettier": "3.9.10",
+    "sass": "1.105.1"
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+<title id="title">책을 읽는 SSU-Time 구름 캐릭터</title>
+<ellipse cx="200" cy="349" rx="115" ry="15" fill="#bce8e9" opacity=".55"/>
+<circle cx="200" cy="178" r="152" fill="#f4ffff"/><circle cx="298" cy="95" r="20" fill="#fff7cf"/>
+<path d="M78 139q-22-50 20-62 12-32 45-11 31-31 55 3 43-8 44 29 37 20 6 51z" fill="#68d5e0" stroke="#174a60" stroke-width="5"/>
+<path d="M117 141q-12-47 29-55 21-19 40 3 40-4 41 34l9 131q-3 57-64 53-62-4-57-52z" fill="#fffefa" stroke="#174a60" stroke-width="5"/>
+<path d="M145 137q12-13 23 0m20 0q12-13 23 0" fill="none" stroke="#174a60" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="157" cy="167" rx="5" ry="7" fill="#174a60"/><ellipse cx="195" cy="167" rx="5" ry="7" fill="#174a60"/>
+<path d="M170 185q8 10 16 0" fill="none" stroke="#174a60" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="142" cy="186" rx="13" ry="6" fill="#f4b5ae" opacity=".7"/><ellipse cx="211" cy="185" rx="13" ry="6" fill="#f4b5ae" opacity=".7"/>
+<path d="M116 215q-23-12-32 8-6 24 33 27m116-35q24-12 30 8 5 25-29 28" fill="#fffefa" stroke="#174a60" stroke-width="5"/>
+<path d="M140 208q38 22 74 0l8 67h-90z" fill="#b8ebf2"/><path d="M161 223h25m-13-8v16" stroke="#174a60" stroke-width="4" stroke-linecap="round"/>
+<path d="M104 279q-18-10-27 2-10 13 11 26l42 11 17-22zm116 3q20-13 32 0 10 12-10 26l-34 8-15-20z" fill="#fffefa" stroke="#174a60" stroke-width="5"/>
+<path d="M95 306l82 18 112-20-12 32-97 16-80-21z" fill="#f7dc9b" stroke="#174a60" stroke-width="5" stroke-linejoin="round"/>
+<path d="M121 279q35-8 59 10 26-18 64-11l8 42q-37-9-72 7-25-15-65-11z" fill="#fff" stroke="#174a60" stroke-width="5" stroke-linejoin="round"/>
+<path d="M180 291v34m-50-35 34 9m-36 2 35 8m29-10 37-10m-35 20 36-10" stroke="#c4e2e5" stroke-width="3" stroke-linecap="round"/>
+<path d="m283 230 38-14 12 43-38 14z" fill="#ffedb5" stroke="#fff" stroke-width="7"/><path d="m295 234 17-6m-15 14 18-6m-15 14 18-6" stroke="#d7b96f" stroke-width="3"/>
+<path d="m59 207 8-30 33 10-9 31z" fill="#d5f1f8"/><path d="m69 190 18 5m-20 3 18 5" stroke="#9ccfd9" stroke-width="3"/>
+</svg>

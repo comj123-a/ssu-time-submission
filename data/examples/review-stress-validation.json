@@ -1,0 +1,33 @@
+{
+  "schemaVersion":"ssu-review-stress-v1",
+  "source":"synthetic",
+  "labelOrigin":"assistant-authored-provisional",
+  "split":"validation",
+  "notice":"개발 파일과 문장·그룹을 분리해 먼저 작성한 검수용 자작 예제. 작성 주체가 같으므로 블라인드·실제 리뷰 독립 평가가 아닙니다. 생략 항목은 missing입니다.",
+  "cases":[
+    {"id":"val-01","group":"v-workload","text":"숙제 부담이 가벼웠음.","expected":{"assignment":"low"}},
+    {"id":"val-02","group":"v-team","text":"팀 프로젝트는 아예 없습니다.","expected":{"teamwork":"low"}},
+    {"id":"val-03","group":"v-exam","text":"기말고사 문제가 어려워서 오래 풀었어요.","expected":{"exam":"high"}},
+    {"id":"val-04","group":"v-attendance","text":"출석은 매 수업마다 확인해요.","expected":{"attendance":"high"}},
+    {"id":"val-05","group":"v-grading","text":"성적은 넉넉하게 주시는 편입니다.","expected":{"grading":"high"}},
+    {"id":"val-06","group":"v-medium","text":"레포트 분량은 적당했어요.","expected":{"assignment":"medium"}},
+    {"id":"val-07","group":"v-rumor","text":"학점이 짜다는 소문만 들었어요.","expected":{"grading":"unclear"}},
+    {"id":"val-08","group":"v-wish","text":"과제가 없으면 좋겠어요.","expected":{"assignment":"unclear"}},
+    {"id":"val-09","group":"v-past-review","text":"시험이 어렵다는 후기만 봤습니다.","expected":{"exam":"unclear"}},
+    {"id":"val-10","group":"v-double-negative","text":"팀플이 없지 않지만 횟수는 몰라요.","expected":{"teamwork":"unclear"}},
+    {"id":"val-11","group":"v-zero","text":"숙제 하나도 없어서 주말이 편했어요.","expected":{"assignment":"low"}},
+    {"id":"val-12","group":"v-burden","text":"시험 부담은 중간 정도예요.","expected":{"exam":"medium"}},
+    {"id":"val-13","group":"v-difficulty","text":"수업 내용은 기초부터 설명해서 쉬웠습니다.","expected":{"difficulty":"low"}},
+    {"id":"val-14","group":"v-atmosphere","text":"분위기는 토론 위주라 활기찼어요.","expected":{"atmosphere":"high"}},
+    {"id":"val-15","group":"v-unannounced","text":"과제의 양은 아직 공지가 안 나와서 알 수 없어요.","expected":{"assignment":"unclear"}},
+    {"id":"val-16","group":"v-conflict","text":"과제가 많음. 그런데 과제가 없음.","expected":{"assignment":"mixed"}},
+    {"id":"val-17","group":"v-no-topic","text":"교재값이 많이 들고 책가방이 무거웠어요.","expected":{}},
+    {"id":"val-18","group":"v-negated-many","text":"팀플이 많지는 않았고 다른 설명은 생략할게요.","expected":{"teamwork":"low"}},
+    {"id":"val-19","group":"v-explicit-count","text":"이번 수업 과제 0개였음.","expected":{"assignment":"low"}},
+    {"id":"val-20","group":"v-presentation","text":"발표한 적은 없습니다.","expected":{"teamwork":"low"}},
+    {"id":"val-21","group":"v-not-low","text":"과제가 적다는 건 아님.","expected":{"assignment":"unclear"}},
+    {"id":"val-22","group":"v-joke","text":"학점이 후하다니 농담이에요.","expected":{"grading":"unclear"}},
+    {"id":"val-23","group":"v-synonym","text":"출결은 깐깐한 편이었습니다.","expected":{"attendance":"high"}},
+    {"id":"val-24","group":"v-two-features","text":"난이도는 보통이고 시험 부담은 커요.","expected":{"difficulty":"medium","exam":"high"}}
+  ]
+}

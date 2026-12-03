@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "ssu-synthetic-review-demo-v1",
+  "notice": "직접 작성한 가상 과목·교수·강의평. 학교 자료나 실제 정확도 평가 자료가 아닙니다.",
+  "term": { "year": 2026, "semester": "2" },
+  "courses": [
+    {
+      "id": "synthetic-semantic",
+      "code": "SYN005",
+      "name": "가상 의미분석과목",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "synthetic-semantic-E",
+          "professor": "가상 의미분석 E 교수",
+          "day": 1,
+          "start": 720,
+          "end": 810
+        },
+        {
+          "id": "synthetic-semantic-L",
+          "professor": "가상 의미분석 L 교수",
+          "day": 1,
+          "start": 720,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "id": "synthetic-fixed",
+      "code": "SYN001",
+      "name": "가상 컴퓨터기초",
+      "category": "전공필수",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "synthetic-fixed-F",
+          "professor": "가상 기초 교수",
+          "day": 0,
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "id": "synthetic-web",
+      "code": "SYN002",
+      "name": "가상 웹프로그래밍",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "synthetic-web-A",
+          "professor": "가상 A 교수",
+          "day": 1,
+          "start": 540,
+          "end": 630
+        },
+        {
+          "id": "synthetic-web-B",
+          "professor": "가상 B 교수",
+          "day": 0,
+          "start": 630,
+          "end": 720
+        },
+        {
+          "id": "synthetic-web-C",
+          "professor": "가상 C 교수",
+          "day": 2,
+          "start": 840,
+          "end": 930
+        },
+        {
+          "id": "synthetic-web-D",
+          "professor": "가상 D 교수",
+          "day": 3,
+          "start": 840,
+          "end": 930
+        }
+      ]
+    },
+    {
+      "id": "synthetic-collision",
+      "code": "SYN003",
+      "name": "가상 충돌검사과목",
+      "category": "전공선택",
+      "credits": 3,
+      "sections": [
+        {
+          "id": "synthetic-collision-F",
+          "professor": "가상 충돌 교수",
+          "day": 1,
+          "start": 540,
+          "end": 630
+        }
+      ]
+    },
+    {
+      "id": "synthetic-art",
+      "code": "SYN004",
+      "name": "가상 예술과디자인",
+      "category": "교양선택",
+      "credits": 2,
+      "description": "예술 디자인 창작 문화",
+      "sections": [
+        {
+          "id": "synthetic-art-G",
+          "professor": "가상 교양 교수",
+          "day": 3,
+          "start": 660,
+          "end": 750
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "syn-semantic-1",
+      "sectionId": "synthetic-semantic-E",
+      "text": "과제는 산더미처럼 쌓여요."
+    },
+    {
+      "id": "syn-semantic-2",
+      "sectionId": "synthetic-semantic-L",
+      "text": "과제가 적어요."
+    },
+    {
+      "id": "syn-fixed-1",
+      "sectionId": "synthetic-fixed-F",
+      "text": "과제량은 보통이에요. 팀플이 없어요. 시험 부담은 보통이에요."
+    },
+    {
+      "id": "syn-a-1",
+      "sectionId": "synthetic-web-A",
+      "text": "과제가 적어요. 팀플이 없어요. 시험 부담이 커요. 난이도가 어려워요."
+    },
+    {
+      "id": "syn-a-2",
+      "sectionId": "synthetic-web-A",
+      "text": "과제가 많지는 않아요. 팀 프로젝트는 하지 않아요. 시험이 어려워요."
+    },
+    {
+      "id": "syn-a-3",
+      "sectionId": "synthetic-web-A",
+      "text": "과제는 한 학기에 손에 꼽을 정도예요."
+    },
+    {
+      "id": "syn-b-1",
+      "sectionId": "synthetic-web-B",
+      "text": "과제가 많아요. 팀플이 많아요. 시험 부담이 적어요. 난이도가 쉬운 편이에요."
+    },
+    {
+      "id": "syn-b-2",
+      "sectionId": "synthetic-web-B",
+      "text": "과제가 매주 나와요. 팀 프로젝트가 여러 번 진행돼요. 시험이 쉬워요."
+    },
+    {
+      "id": "syn-b-3",
+      "sectionId": "synthetic-web-B",
+      "text": "과제는 산더미처럼 쌓여요."
+    },
+    {
+      "id": "syn-c-1",
+      "sectionId": "synthetic-web-C",
+      "text": "과제가 적어요. 팀플이 없어요. 시험이 쉬워요."
+    },
+    {
+      "id": "syn-c-2",
+      "sectionId": "synthetic-web-C",
+      "text": "과제가 많아요. 팀플이 많아요. 시험이 어려워요."
+    },
+    {
+      "id": "syn-d-1",
+      "sectionId": "synthetic-web-D",
+      "text": "자료를 내려받을 수 있었고 강의실에 화면이 있었어요."
+    },
+    {
+      "id": "syn-block-1",
+      "sectionId": "synthetic-collision-F",
+      "text": "과제량은 보통이에요. 시험 부담은 보통이에요."
+    },
+    {
+      "id": "syn-art-1",
+      "sectionId": "synthetic-art-G",
+      "text": "과제가 적어요. 팀플은 한 번 했어요. 수업 분위기는 활기차요."
+    },
+    {
+      "id": "syn-art-2",
+      "sectionId": "synthetic-art-G",
+      "text": "과제가 많지는 않아요. 시험 부담이 적어요. 학점을 후하게 줘요."
+    }
+  ]
+}
